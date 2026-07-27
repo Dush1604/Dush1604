@@ -1,6 +1,6 @@
 # Hi, I'm Dushyant 👋
 
-Computer Engineering student at Queen's University (Smith Engineering) with a focus on fullstack development, embedded systems, and distributed networks. I build end-to-end IoT and web platforms — from firmware to cloud infrastructure - with an emphasis on engineering rigor over shallow feature-stacking.
+Computer Engineering student at Queen's University (Smith Engineering) with a focus on fullstack development, embedded systems, and distributed networks. I build end-to-end IoT and web platforms - from firmware to cloud infrastructure - with an emphasis on engineering rigor over shallow feature-stacking.
 
 🎓 Entering 2nd year, Computer Engineering - Queen's University, Kingston, ON
 📈 3.72 GPA | Comfortable moving between firmware, backend, and algorithmic problem-solving
